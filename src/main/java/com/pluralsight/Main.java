@@ -6,6 +6,8 @@ public class Main {
     public static void main(String[] args) {
         ArrayList<Asset> Assets = new ArrayList<>();
 
+        Asset asset = new Asset();
+
         Assets.add(new House(
                 "My house",
                 "2026-05-12",
